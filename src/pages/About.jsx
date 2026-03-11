@@ -1,4 +1,5 @@
-import profileImage from "../assets/IMG_9098.jpeg";   
+import profileImage from "../assets/IMG_9098.jpeg";
+
 const About = () => {
   const skills = [  
     "React",
@@ -21,9 +22,9 @@ const About = () => {
           <div className="flex justify-center">
             <div className="w-64 h-64 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-full overflow-hidden shadow-xl">
               <img 
-                 src={profileImage}
-                 alt="Photo de profil" 
-                 className="w-full h-full object-cover"
+                src={profileImage}
+                alt="Portrait du développeur - profil professionnel" // Alt plus descriptif
+                className="w-full h-full object-cover"
               />
             </div>
           </div>
@@ -56,9 +57,10 @@ const About = () => {
               ))}
             </div>
             
-            {/* Bouton CV */}
+            {/* Bouton CV avec href valide */}
             <a 
-              href="#" 
+              href="/cv.pdf" 
+              download
               className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition"
             >
               Télécharger mon CV
